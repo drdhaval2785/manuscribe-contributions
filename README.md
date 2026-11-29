@@ -18,7 +18,7 @@ Nothing here is sent automatically, and nothing is contributed without the edito
 2. In the Manuscript tab, answer the question about training (Settings › Recognition asks it, if you tick that you
    wish to be asked). A yes needs the right to share the images confirmed.
 3. **Contribute corrected lines…** saves a file, `manuscribe-contribution-c….zip`, and opens a new issue here with its
-   form filled in. Drag the file into the **Sealed package** box and submit. With the consent of wording 4 the file
+   form filled in. Drag the file into the **Sealed package** box and submit. With the consent of wording 5 the file
    also holds the folio sides whose blocks you drew on that side itself (Calibrate; not a calibration applied from
    another side) and whose every block holds as many lines of text as you gave it: they teach the segmenter.
 4. A bot answers on the issue within a few minutes: the package is registered, or it says what is wrong.
@@ -26,7 +26,7 @@ Nothing here is sent automatically, and nothing is contributed without the edito
 **What is public and what is not.** The issue is public: it shows the manuscript's name as you gave it, its language
 and script, the number of lines and folio sides, the date and wording of your consent, and your GitHub account. The
 lines and sides themselves (their images and texts) are sealed in the file: they are encrypted to the maintainer's
-key, and only the maintainer can open them. Folio sides are taken only on a consent that gives them (wording 4). The
+key, and only the maintainer can open them. Folio sides are taken only on a consent that gives them (wording 5). The
 sealed files are kept in a draft release that only the maintainer sees.
 
 **Withdrawing.** Manuscribe's **Withdraw…** (Manuscript tab) opens a "Withdraw contributed lines" issue naming the
